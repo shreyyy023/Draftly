@@ -871,3 +871,5 @@ uvicorn src.api.routes:app --reload
 ---
 
 Built with FastAPI · LangChain DeepAgents · LangGraph · Ollama · Streamlit
+By:
+Shrey Patel
